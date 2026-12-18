@@ -2,6 +2,10 @@
 // Copyright (c) 2026 The bare-swift Project Authors.
 
 /// Errors thrown by ``Hex`` decoding functions.
+///
+/// This enum is frozen: no cases will be added before 2.0, so an exhaustive
+/// `switch` over it needs no `default:` case.
+@frozen
 public enum HexError: Error, Equatable, Sendable {
     /// The input had an odd number of hex digits. Hex encoding requires an
     /// even count (two digits per byte). The associated value is the offending
